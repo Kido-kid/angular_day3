@@ -1,0 +1,19 @@
+.layout{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+
+    &__sidebar{
+        display: flex;
+        flex-direction: row;
+
+        &--side{
+        
+            width: 150px;
+        }
+        &--main{
+            flex: 1;
+            padding: 20px;
+        }
+    }
+}

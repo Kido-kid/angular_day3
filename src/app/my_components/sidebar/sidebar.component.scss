@@ -1,0 +1,30 @@
+aside {
+  background-color: #ecf0f1;   
+  padding: 20px;
+  height: 100%;                
+  box-shadow: inset -1px 0 0 #bdc3c7; 
+}
+
+aside h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+aside ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+aside li {
+  margin: 8px 0;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+aside li:hover {
+  background-color: #dfe6e9; 
+}
